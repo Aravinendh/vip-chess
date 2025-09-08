@@ -1,0 +1,2 @@
+# Ignore all Debug directories anywhere in the repo
+**/Debug/
